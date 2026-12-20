@@ -33,7 +33,6 @@ assessment.
 ### 📫 Connect With Me
 - GitHub: [Tanu15-coder](https://github.com/Tanu15-coder)
 - Email: tanushree7724@gmail.com
-- Leetcode-https://leetcode.com/u/GiddyHeart15/
 - LinkedIn- https://www.linkedin.com/in/tanus15/
 
 ---
